@@ -1,12 +1,18 @@
 {
-    "id": 10000000,
-    "name": "By Limd",
-    "author": "Will Be Changed",
-    "creators": ["Chud"],
-    "verifier": "no",
-    "verification": "n",
-    "percentToQualify": "100",
-    "password": "Free To Copy",
+    "id": ID,
+    "name": "LVLName",
+    "author": "Rating",
+    "creators": ["Creator"],
+    "verifier": "Verifier",
+    "verification": "Verification",
+    "percentToQualify": 50,
+    "password": "Not Copyable",
     "records": [
+        {
+            "user": "TTLE",
+            "link": "COMPLETION",
+            "percent": 100,
+            "hz": 10
+        }
     ]
 }
