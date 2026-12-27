@@ -1,5 +1,5 @@
 {
-    "id": 2,
+    "id": 200,
     "name": "LVLName",
     "author": "Rating",
     "creators": ["Creator"],
@@ -12,7 +12,7 @@
             "user": "TTLE",
             "link": "COMPLETION",
             "percent": 100,
-            "hz": 10
+            "hz": 60
         }
     ]
 }
